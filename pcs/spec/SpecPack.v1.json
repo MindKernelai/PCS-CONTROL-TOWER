@@ -1,0 +1,5 @@
+{
+  "version": "v1",
+  "features": ["test/pcs-activity"],
+  "acceptance": []
+}
